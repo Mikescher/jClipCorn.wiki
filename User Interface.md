@@ -1,6 +1,6 @@
 You can reach much all important functions through the main window:
 
-![main-view](https://raw.github.com/Mikescher/jClipCorn/master/README-FILES/main-view.png)
+![main-view](FILES/main-view.png)
 
 In the middle are all the movies. Click once to select the movie and see it's cover.  
 Double-Click to play a movie (multi-part movies are automatically added to the VLC playlist).  
@@ -11,10 +11,10 @@ Beside the movies you can see additional information. (If you have watched the m
 
 If you want ore information about a movie you can select *"Preview"* from the context menu
 
-![movie-preview](https://raw.github.com/Mikescher/jClipCorn/master/README-FILES/movie-preview.png)
+![movie-preview](FILES/movie-preview.png)
 
 By double-clicking a series you will get an overview over all seasons and which episodes you have already watched.
 
-![series-preview](https://raw.github.com/Mikescher/jClipCorn/master/README-FILES/series-preview.png)
+![series-preview](FILES/series-preview.png)
 
 With the button "*Play next episode*" ClipCorn will try to automatically find the next episode you need to watch and play it.

@@ -14,7 +14,7 @@ Right-click on a series and click on "*Generate folder structure*".
 Here you need to choose the folder where **all** the series are located *(not the folder of the individual series)*.  
 After that you see the changes that will be made on the file system by clicking on *test*. 
 
-![generate-folder-structure](https://raw.github.com/Mikescher/jClipCorn/master/README-FILES/generate-folder-structure.png)
+![generate-folder-structure](FILES/generate-folder-structure.png)
 
  - **red** are errors
  - **yellow** are no-changes
