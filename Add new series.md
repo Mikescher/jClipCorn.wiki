@@ -42,5 +42,13 @@ The omniparser tries automatically to extract the raw episode titles in three st
 
 >**Tip:**  
 >A really good source for episode titles are the Wikipedia episode lists.  
->On Firefox hold *[Ctrl]* and click on all the table cells with the episode titles. After that  you can copy them with *[Ctrl]*+*[C]* and insert them into the omniparser.  
+>On Firefox hold <kbd>Ctrl</kbd> and click on all the table cells with the episode titles. After that  you can copy them with <kbd>Ctrl</kbd>+<kbd>C</kbd> and insert them into the omniparser.  
 >Because this way you will get one episode per line you can directly insert them into the step-2 text field.  
+
+After that you can manually edit the details of some episodes, or quit the dialog with **[OK]**.  
+In this dialog **[OK]** does **not** accept the changes. All changes are done even before you press close the dialog.
+
+
+>**Note:**  
+>File names have a special format to be drive and file relative.  
+>For more info see the [relative paths](Relative Paths.md) wiki entry

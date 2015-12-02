@@ -1,6 +1,4 @@
-### Adding a movie
-
-Either go through the menu (*Movies* -> *Add Movie*) or through the toolbar icon or through the default shortcut *[Ctrl]*+*[I]*.
+Either go through the menu (*Movies* -> *Add Movie*) or through the toolbar icon or through the default shortcut <kbd>Ctrl</kbd>+<kbd>I</kbd>.
 
 > **Tip:**  
 > Under the menu *Extras* -> *Scan folder* you can find all movies/series in a folder which are not part of the current database.
@@ -12,6 +10,10 @@ For example here the second part is automatically inserted.
 Also the name, film series, format, size, language and quality is filled in.
 
 ![addmovie-insert](FILES/addmovie-insert.png)
+
+>**Note:**  
+>File names have a special format to be drive and file relative.  
+>For more info see the [relative paths](Relative Paths.md) wiki entry
 
 For the rest of meta data we click on **parse Movie online** and the data is queries from [IMDB.com](imdb.com)
 

@@ -1,5 +1,3 @@
-### Check Database for errors
-
 Under the menu entry *Database* -> *Validate Database* you can test your database for problems.
 
 Common problems are:
