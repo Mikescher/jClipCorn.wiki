@@ -1,16 +1,18 @@
 **[[HOME|Home]]**
 
 **Intro**
-* [README](https://github.com/Mikescher/jClipCorn/blob/master/README.md)
-* [[Open a movie/series|User Interface]]
-* [[Searching and Filtering|User Interface]]
-* [[Tags|User Interface]]
+* *[README](https://github.com/Mikescher/jClipCorn/blob/master/README.md)*
+* [[Introduction]]
+* [[Preview a movie|User Interface#movie-preview]]
+* [[Open a series|User Interface#series-preview]]
+* [[Searching and Filtering|User Interface#searching-and-filtering]]
+* [[Tags|User Interface#tags]]
 
 **Common operations**
 * [[Add new movie]]
 * [[Add new series]]
 * [[Check database]]
-* [[View Log|User Interface]]
+* [[View Log|User Interface#log-view]]
 
 **Special features**
 
@@ -18,14 +20,14 @@
 * [[Statistics]]
 * [[Export and Import|Export]]
 * [[Check database for errors|Check database]]
-* [[Crop and edit covers|User Interface]]
+* [[Crop and edit covers|User Interface#image-cropping]]
 
 
 **Expert features**
 
 * [[Import viewed/not-viewed state data|External view data]]
 * [[Move series after drive rename|Move series]]
-* [[View the internal log|User Interface]]
+* [[View the internal log|User Interface#log-view]]
 * 
 **Technical documentation**
 
