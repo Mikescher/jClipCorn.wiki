@@ -16,7 +16,7 @@
 
 **Special features**
 
-* [[Commandline arguments]]
+* [[Command line arguments|Commandline arguments]]
 * [[Statistics]]
 * [[Export and Import|Export]]
 * [[Check database for errors|Check database]]

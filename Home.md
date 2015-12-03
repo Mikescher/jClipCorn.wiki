@@ -1,6 +1,6 @@
 jClipCorn is a portable movie and series manager.
 
-![logo](FILES/logo.png)
+![jcc-logo](FILES/jcc-logo.png)
 
 Supported operating systems:
 
