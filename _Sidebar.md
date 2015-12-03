@@ -18,6 +18,7 @@
 * [[Statistics]]
 * [[Export and Import|Export]]
 * [[Check database for errors|Check database]]
+* [[Import viewed/not-viewed state data|External view data]]
 
 **Technical documentation**
 
