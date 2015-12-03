@@ -24,11 +24,10 @@ jClipCorn is a portable movie and series manager for single-folder movie organiz
  - Tag and rate your watched movies
  - Works under Windows, Linux *(and probably OS X)*
 
-&nbsp;
+###[DOWNLOAD](http://www.github.com/Mikescher/jClipCorn/releases)
+###[HOMEPAGE](http://www.mikescher.de/programs/view/jClipCorn)
+###[CHANGELOG](https://raw.githubusercontent.com/Mikescher/jClipCorn/master/changelog.txt)
 
-###[<kbd>DOWNLOAD</kbd>](http://www.github.com/Mikescher/jClipCorn/releases)
-###[<kbd>HOMEPAGE</kbd>](http://www.mikescher.de/programs/view/jClipCorn)
-###[<kbd>CHANGELOG</kbd>](https://raw.githubusercontent.com/Mikescher/jClipCorn/master/changelog.txt)
 
 &nbsp;
 
