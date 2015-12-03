@@ -1,3 +1,5 @@
+**[[HOME|Home]]**
+
 **Intro**
 * [README](https://github.com/Mikescher/jClipCorn/blob/master/README.md)
 * [[Open a movie/series|User Interface]]

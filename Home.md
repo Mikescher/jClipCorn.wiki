@@ -13,5 +13,4 @@ Programming language:
  - java
 
 Please use this wiki to get an overview over all the features.  
-You can start reading with the [**README**](https://github.com/Mikescher/jClipCorn/blob/master/README.md) file of the project.
-
+You can start reading with the [[Introduction]].
