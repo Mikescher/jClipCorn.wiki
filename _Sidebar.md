@@ -18,13 +18,15 @@
 * [[Statistics]]
 * [[Export and Import|Export]]
 * [[Check database for errors|Check database]]
+* [[Crop and edit covers|User Interface]]
+
 
 **Expert features**
 
 * [[Import viewed/not-viewed state data|External view data]]
 * [[Move series after drive rename|Move series]]
 * [[View the internal log|User Interface]]
-
+* 
 **Technical documentation**
 
 * [[File name rules|Filename rules]]

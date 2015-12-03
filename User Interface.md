@@ -131,3 +131,11 @@ Damaged movies:
 Watch later:
 [0|[14|0],[3|[8|7,0,1],[11|3]],[13|0]]
 ~~~
+
+###Image Cropping
+
+In all add/edit-dialogs (add-movie, add-series, add-season add-episode, ...) you can edit an cover with the **[Crop]** button. When you click it an dialog opens where you can crop the cover image and apply other transformations to it:
+
+![crop-dialog](FILES/crop-dialog.png)
+
+You can also see the ratio of the cropped image. jClipCorn looks best with covers that have an ratio of `0.72 width/height`
