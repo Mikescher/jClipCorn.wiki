@@ -1,9 +1,3 @@
-jClipCorn
-------------------
-*a portable movie and series manager for Windows and Linux*
-
-
-
 > **Disclaimer:**  
 > Use this software only in a country which allows for private copies of your bought DVD's.  
 > Use this software only to manage copies of movies which you own.  
