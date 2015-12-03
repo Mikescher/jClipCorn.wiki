@@ -1,5 +1,7 @@
 Under the menu entry *Database* -> *Validate Database* you can test your database for problems.
 
+![check-database-results](FILES/check-database-results.png)
+
 Common problems are:
 
 ####Wrong file names for movies
