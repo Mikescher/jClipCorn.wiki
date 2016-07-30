@@ -3,7 +3,7 @@ Here are the formal naming conventions:
 
 `name` `space` `film series in roman literals` `space+hyphen+space` `sub-title` `space` `[language]` `space` `(Part %d)` `dot` `file extension`
 
-//---------------------------------------------------------------
+---------------------------------------------------------------
 
 Name, sub-title, etc contain only Upper/Lowercase letters and Numbers (no special chars like brackets, etc)
 
@@ -53,15 +53,22 @@ Because file name can't have colons in them, the colon will be replaced with ano
 X-Men IV - Origins - Wolverine.mkv
 ~~~
 
+###Groups
+
+If the element has any groups assigned they appear in double brackets after the title (but before language and parts)
+
 ###EBNF Syntax
 
 ~~~
-FILENAME    = [ZYKLUS CONNECTOR] TITLE [SPACE LANGUAGE] [SPACE PART] EXTENSION
-ZYKLUS      = SERIESNAME SPACE ROMANNUMBER
+FILENAME    = [ZYKLUS CONNECTOR] TITLE [SPACE GROUPS] [SPACE LANGUAGE] [SPACE PART] EXTENSION
+ZYKLUS      = ZYKLUSNAME SPACE ROMANNUMBER
 LANGUAGE    = "[" ("ENG"|"GER"|"MUT"|"FR") "]"
+GROUPS      = GROUP [SPACE GROUPS]
+GROUP       = "[[" GROUPNAME "]]"
 PART        = "(Part " PARTNUMBER ")"
 TITLE       = STRING
-SERIESNAME  = STRING
+ZYKLUSNAME  = STRING
+GROUPNAME   = STRING
 PARTNUMBER  = NUMBER
 ROMANNUMBER = { "I" | "V" | "X" }
 EXTENSION   = "." CHAR CHAR {CHAR}

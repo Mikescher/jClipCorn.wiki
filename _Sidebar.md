@@ -6,7 +6,7 @@
 * [[Preview a movie|User Interface#movie-preview]]
 * [[Open a series|User Interface#series-preview]]
 * [[Searching and Filtering|User Interface#searching-and-filtering]]
-* [[Tags|User Interface#tags]]
+* [[Movie and series metadata|Metadata]]
 
 **Common operations**
 * [[Add new movie]]

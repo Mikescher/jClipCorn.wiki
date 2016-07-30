@@ -37,23 +37,6 @@ All the logs are also saved in an file named "jClipCorn.log"
 
 If you encounter an error please open an issue on Github and provide me with your log-file.
 
-###Tags
-
-For later reference you can add tags to movies. For example you can tag movies with the "watch later" tag or with the "watch never" tag.
-
-You can also mark movies with damaged files, the wrong language or an unsatisfactory quality.
-
-Currently the following tags are implemented:
-
- - **BAD_QUALITY**
- - **MISSING_TIME**
- - **FILE_CORRUPTED**
- - **WATCH_LATER**
- - **WRONG_LANGUAGE**
- - **WATCH_NEVER**
-
-If you have ideas for more tags feel free to message me (best to craete an issue on github)
-
 ###Searching and Filtering
 
 ![main-view](FILES/main-view.png)

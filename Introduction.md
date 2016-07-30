@@ -50,11 +50,13 @@ A special [format syntax](https://github.com/Mikescher/jClipCorn/wiki/Relative-p
 
 First copy the executable (either jClipCorn.jar or jClipCorn.exe) into the folder where you have your movies, then execute it (it needs read and write permissions).
 
-On the first start it should create a folder "*ClipCornDB*" where the database is stored.
+On the first startyou get an initial configuration wizard where you have to set a few options, like database type, language, theme etc.
+
+After that you should see the main window.
 
 ![main-empty-metal](https://raw.githubusercontent.com/wiki/Mikescher/jClipCorn/FILES/main-empty-metal.png)
 
-You can see this in the log view (icon in the bottom status bar, to the right of the progress bar).
+You can see in the log view that a new database was created (icon in the bottom status bar, to the right of the progress bar).
 
 ![log-recreate](https://raw.githubusercontent.com/wiki/Mikescher/jClipCorn/FILES/log-recreate.png)
 
